@@ -1,0 +1,3 @@
+Express as we learned in 301 "does the heavy lifting for us". After learning more about middleware express did that and more. Express as a middleware management tool is really awesome because it allows devs to use multiple middlewares easily by just chaining them together with app.use 
+
+Also I had always thought middleware to be a huge library of code with just pages upon pages of functions when in reality it could just be a couple of functions in a file that it references. In the end all middleware does is manipulate the incoming data to make it easier to work with when the server receives it. 
