@@ -1,0 +1,2 @@
+I read through the mongoose docs and have a fair idea on how to us mongoose and more importantly how to modularly use mongoose so my applications can be more versatile. 
+I did however have some questions about the express method router.param. The reading said that it "adds callback triggers to route parameters, where name is the name of the parameter and callback is the callback function." So does that mean that router.param adds on functions to the request body to be passed along like middleware? 
