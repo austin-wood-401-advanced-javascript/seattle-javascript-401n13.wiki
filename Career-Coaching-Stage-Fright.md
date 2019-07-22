@@ -1,0 +1,4 @@
+From the reading it seems like overcoming stage fright is something like just don't let yourself get in your own head. If you do end up having feelings of stage fright you need to acknowledge them and push them away while pulling your focus back to your task and audience. 
+It told me to limit my caffeine and sugar intake which is terrifying because these days I start my coding day with at least one cup haha. 
+I need to prepare ahead of time mentally and keep my eyes only focused on what it would look like if I did everything perfectly. 
+"Be natural and be yourself, everyone makes mistakes." those are great in text but thinking about trying to just "overcome" stage fright seems like it's going to be more practice than mental prep for me. 
