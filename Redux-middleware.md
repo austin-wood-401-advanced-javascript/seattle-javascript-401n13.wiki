@@ -10,4 +10,4 @@
 
 * When passing in middleware with applymiddleware it follows this syntax ``` applyMiddleware ({ getState, dispatch }) => next => action ```
 Middleware for react seems pretty limited, or maybe I just don’t see the reason for it beyond Thunk
-####  applyMiddleware takes in the list of middlewares to run. 
+####  applyMiddleware takes in the list of middlewares to run. ****
