@@ -14,5 +14,6 @@
 * The username and password are combined with a single colon (:). This means that the username itself cannot contain a colon.
 * The resulting string is encoded into an octet sequence. The character set to use for this encoding is by default unspecified, as long as it is compatible with US-ASCII, but the server may suggest use of UTF-8 by sending the charset parameter. Then the resulting string is encoded using a variant of Base64.
 The authorization method and a space (e.g. "Basic ") is then prepended to the encoded string.
-For example, if the browser uses Aladdin as the username and OpenSesame as the password, then the field's value is the base64-encoding of Aladdin:OpenSesame, or QWxhZGRpbjpPcGVuU2VzYW1l. Then the Authorization header will appear as:
-Authorization: Basic QWxhZGRpbjpPcGVuU2VzYW1l
+#### Example:
+*  if the browser uses Aladdin as the username and OpenSesame as the password, then the field's value is the base64-encoding of Aladdin:OpenSesame, or QWxhZGRpbjpPcGVuU2VzYW1l. Then the Authorization header will appear as:
+* Authorization: Basic QWxhZGRpbjpPcGVuU2VzYW1l
